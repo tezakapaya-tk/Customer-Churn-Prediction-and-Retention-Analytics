@@ -1,0 +1,21 @@
+feature,mean_abs_shap
+cat__Contract_Month-to-month,0.6958383
+num__tenure,0.49983218
+num__MonthlyCharges,0.30633637
+cat__OnlineSecurity_No,0.24195892
+num__TotalCharges,0.2287227
+cat__InternetService_Fiber optic,0.20514236
+cat__TechSupport_No,0.18677852
+cat__Contract_Two year,0.18431285
+cat__PaymentMethod_Electronic check,0.183159
+cat__MultipleLines_No,0.12509377
+cat__PaperlessBilling_No,0.10936092
+cat__OnlineBackup_No,0.07419219
+cat__StreamingMovies_Yes,0.0674042
+cat__InternetService_DSL,0.06582443
+cat__Contract_One year,0.05816371
+num__SeniorCitizen,0.048107408
+cat__Dependents_No,0.04754949
+cat__StreamingTV_Yes,0.047164273
+cat__PaymentMethod_Mailed check,0.03759878
+cat__gender_Female,0.02727158

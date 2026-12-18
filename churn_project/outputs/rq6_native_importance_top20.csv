@@ -1,0 +1,21 @@
+feature,importance
+cat__Contract_Month-to-month,0.38723212
+cat__InternetService_Fiber optic,0.094149984
+cat__OnlineSecurity_No,0.05249317
+cat__TechSupport_No,0.0463101
+cat__Contract_Two year,0.034115326
+cat__InternetService_No,0.026311232
+cat__InternetService_DSL,0.02473339
+cat__PaymentMethod_Electronic check,0.02287513
+cat__StreamingMovies_Yes,0.022770382
+cat__Contract_One year,0.017241957
+cat__PhoneService_Yes,0.016553028
+num__tenure,0.015912762
+cat__StreamingTV_Yes,0.015134228
+cat__OnlineBackup_No,0.013468715
+cat__PaperlessBilling_Yes,0.012771834
+cat__MultipleLines_No,0.01104626
+cat__PaperlessBilling_No,0.010570567
+cat__PhoneService_No,0.010411128
+num__MonthlyCharges,0.010300656
+num__TotalCharges,0.0101835765

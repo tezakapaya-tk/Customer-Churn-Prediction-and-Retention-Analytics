@@ -1,0 +1,2 @@
+n_total,n_train,n_test,churn_rate_total,best_model,best_strategy,fn_cost,fp_cost,random_state
+7043,5634,1409,0.2653698707936959,XGBoost,class_weight,500.0,50.0,42

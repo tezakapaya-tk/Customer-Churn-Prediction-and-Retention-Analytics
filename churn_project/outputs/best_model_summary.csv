@@ -1,0 +1,2 @@
+best_model,best_strategy,accuracy,precision,recall,f1,roc_auc,tn,fp,fn,tp,expected_cost_fn500_fp50,model,strategy,threshold
+XGBoost,class_weight,0.7551454932576295,0.526032315978456,0.7834224598930482,0.6294307196562836,0.8431734222015552,771,264,81,293,53700.0,XGBoost,class_weight,0.5

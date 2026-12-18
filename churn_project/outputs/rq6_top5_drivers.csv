@@ -1,0 +1,6 @@
+feature,mean_abs_shap
+cat__Contract_Month-to-month,0.6958383
+num__tenure,0.49983218
+num__MonthlyCharges,0.30633637
+cat__OnlineSecurity_No,0.24195892
+num__TotalCharges,0.2287227

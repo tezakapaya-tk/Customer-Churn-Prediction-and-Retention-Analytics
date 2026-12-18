@@ -1,0 +1,2 @@
+train_n,test_n,train_churn_rate,test_churn_rate,train_churn_yes,train_churn_no,test_churn_yes,test_churn_no
+5634,1409,0.2653532126375577,0.2654364797728886,1495,4139,374,1035
